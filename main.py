@@ -1,4 +1,4 @@
-"""Cold Brew Concentrate Formula entry, first draft after team review.
+"""Cold Brew Concentrate Formula entry, revised after team review.
 
 This bounty is judged as a recipe, not a joke, so every required
 slot is present inside 180 characters: exact grams, coarse grind,
